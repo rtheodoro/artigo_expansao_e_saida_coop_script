@@ -1,0 +1,46 @@
+\begin{table}[H]
+  \centering
+  \caption{H6: riscos de saída por causa específica}
+  \label{tab:h6-cox}
+  \footnotesize
+  \setlength{\tabcolsep}{2pt}
+  \resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+  \begin{tabular}{lrrrr}
+    \hline
+    & \multicolumn{2}{c}{Proporcional} & \multicolumn{2}{c}{Com interação no tempo} \\ Variável (y - 1) & Liquidação & Incorporação & Liquidação & Incorporação \\
+    \hline
+    Ativo total (ln) & 0,549 (<0,001) & 0,722 (<0,001) & 0,553 (<0,001) & 0,978 (0,877) \\
+    PL/ativo & 0,665 (0,056) & 0,151 (<0,001) & 0,735 (0,147) & 0,145 (<0,001) \\
+    ROA & 0,210 (0,002) & 0,263 (0,071) & 0,305 (0,022) & 4,800 (0,529) \\
+    Liquidez & 1,448 (0,230) & 0,172 (<0,001) & 1,549 (0,148) & 0,192 (<0,001) \\
+    PCLD/carteira & 1,667 (0,174) & 2,188 (0,127) & 1,452 (0,323) & 2,297 (0,103) \\
+    PL negativo & 0,703 (0,332) & 0,043 (0,002) & 0,779 (0,486) & 0,044 (0,002) \\
+    Sistema de três níveis & 0,193 (<0,001) & 0,751 (0,029) & 0,195 (<0,001) & 0,775 (0,059) \\
+    Filiais (ln) & 1,221 (0,467) & 0,746 (0,005) & 1,162 (0,625) & 1,257 (0,703) \\
+    Crescimento do ativo (2 anos) & 0,359 (<0,001) & 0,647 (0,005) & 4,807 (0,005) & 0,662 (0,009) \\
+    Crescimento do ativo $\times$ jovem & 2,687 (<0,001) & 1,207 (0,396) & 11,089 (0,162) & 1,011 (0,968) \\
+    Sem abertura de filial & 1,424 (0,432) & 0,418 (<0,001) & 1,299 (0,569) & 0,416 (0,300) \\
+    Proporção de sobreposições & 1,017 (0,986) & 1,022 (0,923) & 1,313 (0,729) & 1,090 (0,700) \\
+    Proporção de entradas após rival & 0,960 (0,968) & 0,703 (0,127) & 1,309 (0,751) & 0,710 (0,128) \\
+    Entradas de cooperativas no município-sede (ln) & 1,090 (0,670) & 1,077 (0,596) & 1,031 (0,881) & 1,087 (0,553) \\
+    Aumento de agências no município-sede & 1,089 (0,535) & 1,025 (0,816) & 1,062 (0,664) & 1,008 (0,944) \\
+    População do município-sede (ln) & 0,904 (0,192) & 0,982 (0,667) & 0,889 (0,133) & 0,977 (0,571) \\
+    PIB per capita do município-sede (ln) & 1,015 (0,897) & 0,964 (0,683) & 0,987 (0,910) & 2,232 (0,023) \\
+    Cooperativas no município-sede (ln) & 1,123 (0,344) & 0,957 (0,615) & 1,176 (0,196) & 0,971 (0,738) \\
+    Livre admissão & -- & 0,571 (<0,001) & -- & 0,592 (<0,001) \\
+    Incorporações recebidas (ln) & -- & 1,268 (0,153) & -- & 1,283 (0,135) \\
+    Proporção de saltos distantes & -- & 1,611 (0,509) & -- & 1,844 (0,380) \\
+    Crescimento do ativo (2 anos) $\times$ ln idade & -- & -- & 0,343 (<0,001) & -- \\
+    Crescimento do ativo $\times$ jovem $\times$ ln idade & -- & -- & 0,158 (0,103) & -- \\
+    Ativo total (ln) $\times$ ln idade & -- & -- & -- & 0,894 (0,025) \\
+    ROA $\times$ ln idade & -- & -- & -- & 0,280 (0,174) \\
+    Filiais (ln) $\times$ ln idade & -- & -- & -- & 0,859 (0,454) \\
+    Sem abertura de filial $\times$ ln idade & -- & -- & -- & 1,052 (0,866) \\
+    PIB per capita do município-sede (ln) $\times$ ln idade & -- & -- & -- & 0,720 (0,012) \\
+    Eventos / cooperativas-ano & 280 / 22.827 & 560 / 22.827 & 280 / 22.827 & 560 / 22.827 \\
+    \hline
+  \end{tabular}%
+  }
+  \par\vspace{2pt}
+  \parbox{\linewidth}{\footnotesize Nota: Razão de riscos (exp do coeficiente) do modelo de Cox por causa específica, 2003--2024, com a idade como escala de tempo e entrada tardia; p entre parênteses, com erros-padrão robustos agrupados por cooperativa. O evento concorrente é tratado como censura. Todas as especificações incluem o regime regulatório. Colunas 3 e 4: variáveis cuja proporcionalidade é rejeitada a 1\% (Grambsch e Therneau, 1994) interagidas com o log da idade. Proporções de aberturas acumuladas até y - 1; entradas no município-sede em y - 1. Razões winsorizadas a 1\% e 99\% por ano. Retiradas do modelo da causa por terem menos de cinco eventos com valor diferente de zero (liquidação: livre admissão, incorporações recebidas (ln), proporção de saltos distantes; incorporação: nenhuma). \newline Fonte: elaboração própria com dados do Bacen e RFB.}
+\end{table}

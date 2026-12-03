@@ -1,0 +1,38 @@
+\begin{table}[H]
+  \centering
+  \caption{H6: robustez do risco de liquidação}
+  \label{tab:h6-robustez-liquidacao}
+  \footnotesize
+  \setlength{\tabcolsep}{3pt}
+  \resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+  \begin{tabular}{lrrrrr}
+    \hline
+    Variável (y - 1) & Liq. estrita & Janelas de 3 anos & Estratos por regime & Sem reposicionadas & Sem crescimento \\
+    \hline
+    Ativo total (ln) & 0,525 (<0,001) & 0,492 (<0,001) & 0,553 (<0,001) & 0,549 (<0,001) & 0,516 (<0,001) \\
+    PL/ativo & 0,680 (0,095) & 0,394 (0,003) & 0,609 (0,021) & 0,665 (0,056) & 0,599 (0,011) \\
+    ROA & 0,230 (0,009) & 0,075 (<0,001) & 0,162 (<0,001) & 0,210 (0,002) & 0,095 (<0,001) \\
+    Liquidez & 1,452 (0,283) & 1,324 (0,440) & 1,532 (0,166) & 1,448 (0,230) & 1,315 (0,371) \\
+    PCLD/carteira & 1,246 (0,593) & 0,652 (0,408) & 1,342 (0,446) & 1,667 (0,174) & 2,839 (0,002) \\
+    PL negativo & 0,635 (0,267) & 0,428 (0,041) & 0,615 (0,202) & 0,703 (0,332) & 0,787 (0,502) \\
+    Sistema de três níveis & 0,128 (<0,001) & 0,200 (<0,001) & 0,189 (<0,001) & 0,193 (<0,001) & 0,172 (<0,001) \\
+    Filiais (ln) & 1,464 (0,201) & 1,467 (0,216) & 1,186 (0,558) & 1,221 (0,467) & 1,017 (0,955) \\
+    Crescimento do ativo (2 anos) & 0,388 (<0,001) & 0,256 (<0,001) & 0,334 (<0,001) & 0,359 (<0,001) & -- \\
+    Crescimento do ativo $\times$ jovem & 2,455 (0,004) & 5,361 (<0,001) & 2,931 (<0,001) & 2,687 (<0,001) & -- \\
+    Sem abertura de filial & 1,244 (0,619) & 1,503 (0,381) & 1,384 (0,482) & 1,424 (0,432) & 1,156 (0,743) \\
+    Proporção de entradas após rival & 1,097 (0,908) & -- & 0,965 (0,971) & 0,960 (0,968) & 1,142 (0,877) \\
+    Entradas de cooperativas no município-sede (ln) & 0,879 (0,603) & -- & 1,132 (0,537) & 1,090 (0,670) & 1,176 (0,410) \\
+    Aumento de agências no município-sede & 1,136 (0,416) & -- & 1,120 (0,421) & 1,089 (0,535) & 1,136 (0,346) \\
+    População do município-sede (ln) & 0,847 (0,076) & 0,951 (0,586) & 0,884 (0,129) & 0,904 (0,192) & 0,916 (0,239) \\
+    PIB per capita do município-sede (ln) & 0,978 (0,865) & 1,119 (0,440) & 1,031 (0,796) & 1,015 (0,897) & 0,985 (0,894) \\
+    Cooperativas no município-sede (ln) & 1,273 (0,100) & 1,104 (0,504) & 1,166 (0,228) & 1,123 (0,344) & 1,102 (0,411) \\
+    Entradas de cooperativas, 3 anos (ln) & -- & 0,966 (0,823) & -- & -- & -- \\
+    Aumento de agências, 3 anos & -- & 0,900 (0,530) & -- & -- & -- \\
+    Proporção de sobreposições & -- & -- & 0,946 (0,954) & 1,017 (0,986) & 1,221 (0,801) \\
+    Eventos / cooperativas-ano & 219 / 22.827 & 218 / 20.333 & 280 / 22.827 & 280 / 22.827 & 286 / 23.445 \\
+    \hline
+  \end{tabular}%
+  }
+  \par\vspace{2pt}
+  \parbox{\linewidth}{\footnotesize Nota: Como na Tabela~\ref{tab:h6-cox}, coluna 1. Liquidação estrita: ausência de balancete e outras formas tratadas como censura. Janelas de 3 anos: entradas de cooperativas de y - 3 a y - 1 e aumento de agências de y - 4 a y - 1, de 2006 em diante. Estratos por regime: risco de base próprio de cada regime regulatório, em vez do regime como covariável. Sem reposicionadas: saídas cuja data formal é mais de um ano posterior ao último balancete tratadas como censura. Sem crescimento: sem o crescimento do ativo, que exige três balancetes e exclui as cooperativas mais jovens. \newline Fonte: elaboração própria com dados do Bacen e RFB.}
+\end{table}
